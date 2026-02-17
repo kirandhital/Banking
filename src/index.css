@@ -1,0 +1,6 @@
+@import "tailwindcss";
+.glass-card {
+  @apply bg-white/40 backdrop-blur-lg border border-white/20 shadow-lg rounded-2xl;
+}
+
+

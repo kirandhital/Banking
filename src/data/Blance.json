@@ -1,0 +1,7 @@
+[
+    { "lable": "Actual January Balance", "amount": "$130", "Income": "$20" },
+    { "lable": "February Balance", "amount": "$150", "Income": "$40" },
+    { "lable": "March Balance", "amount": "$190", "Income": "$10" },
+    { "lable": "April Balance", "amount": "$200", "Income": "$30" }
+   
+]
